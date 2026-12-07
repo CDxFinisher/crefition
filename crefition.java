@@ -1,4 +1,4 @@
-package com.example.servistakip;
+package com.example.sizinpaketadiniz;
 
 
 

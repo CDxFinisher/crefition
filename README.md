@@ -1,5 +1,5 @@
-# Welcome to GitHub Desktop!
+Bu Java kodu, verilen bir kelimedeki ("crefition") belirli harflerin tanımlı alternatif karakterlerle (aksanlı/diyakritikli karşılıklarıyla) değiştirilmesiyle oluşturulabilecek tüm olası varyasyonları üretir, ekrana yazdırır ve toplam kombinasyon sayısını verir.
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+Bunu geri izleme (uret metodu) algoritmasıyla yapar.
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+Erişim için doyayı yükle ve çalıştır
